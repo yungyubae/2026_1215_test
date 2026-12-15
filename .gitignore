@@ -26,3 +26,5 @@ node_modules/
 .claude/settings.local.json
 .ruff_cache/
 .pytest_cache/
+# 실제 DB의 사본 · 백업 · 저널(bakerydemodb.legacy · -journal · -wal 등)
+bakerydemodb*
